@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memoriales Digitales - Propuesta de Inversión (Universal)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* CONFIGURACIÓN BASE ESTILO VINTAGE / SOLEMNE */
+        * { box-sizing: border-box; }
+        body {
+            background-color: #1e1b18;
+            display: grid;
+            gap: 50px;
+            grid-template-columns: 1fr;
+            margin: 0;
+            padding: 50px 0;
+            place-items: center;
+            font-family: 'Lora', serif;
+            color: #d6d3d1;
+        }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #2a2420;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 80px;
+            border-radius: 2px;
+            border: 12px solid #3e362e;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .slide-container::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("https://www.transparenttextures.com/patterns/paper.png");
+            opacity: 0.2;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        h1, h2, h3 { 
+            font-family: 'Playfair Display', serif; 
+            margin: 0;
+            color: #f5f5f4;
+            letter-spacing: -0.01em;
+        }
+        
+        .slide-title {
+            font-size: 52px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #b39a71;
+            display: inline-block;
+            padding-bottom: 10px;
+            z-index: 2;
+        }
+
+        .accent { color: #b39a71; }
+
+        p, li { font-size: 22px; line-height: 1.6; color: #e7e5e4; }
+
+        .content-area {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+            z-index: 2;
+        }
+
+        .title-layout { text-align: center; justify-content: center; align-items: center; }
+        .title-layout h1 { font-size: 85px; margin-bottom: 20px; font-style: italic; }
+        .title-layout .subtitle { font-size: 28px; color: #b39a71; text-transform: uppercase; letter-spacing: 3px; }
+
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; width: 100%; }
+        
+        .tile { 
+            background: #f5f5f4;
+            padding: 35px; 
+            border: 1px solid #d6d3d1;
+            box-shadow: 6px 6px 0px #b39a71;
+        }
+        .tile h3 { color: #1e1b18; font-size: 28px; margin-bottom: 12px; }
+        .tile p { color: #44403c; font-size: 19px; }
+        .tile .icon { font-size: 40px; color: #b39a71; margin-bottom: 15px; }
+
+        .image-wrapper { 
+            border: 1px solid #b39a71; 
+            padding: 10px; 
+            background: #1e1b18;
+        }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; filter: sepia(0.2); }
+
+        table { width: 100%; border-collapse: collapse; background: #f5f5f4; }
+        th, td { padding: 20px; text-align: left; border: 1px solid #d6d3d1; color: #1e1b18; }
+        th { background: #b39a71; color: #f5f5f4; text-transform: uppercase; }
+
+        .id-badge {
+            background: #b39a71;
+            color: #1e1b18;
+            padding: 10px 20px;
+            font-family: monospace;
+            font-weight: bold;
+            font-size: 32px;
+            display: inline-block;
+            margin-top: 15px;
+        }
+
+        .bullet-list { list-style: none; padding: 0; }
+        .bullet-list li { position: relative; padding-left: 50px; margin-bottom: 25px; }
+        .bullet-list li i { position: absolute; left: 0; top: 5px; color: #b39a71; }
+    </style>
+</head>
+<body>
+
+    <!-- DIAPOSITIVA 1: Portada Universal -->
+    <div class="slide-container title-layout" id="slide1">
+        <h1>Memorial <span class="accent">Eterno</span></h1>
+        <p class="subtitle">Preservación de Legados mediante QR & ID</p>
+        <div style="margin-top: 60px; display: flex; gap: 80px; justify-content: center;">
+            <div style="text-align: center;"><h3 class="accent">Universal</h3><p>Para toda entidad o familia</p></div>
+            <div style="text-align: center;"><h3 class="accent">Neutral</h3><p>Diseño atemporal y solemne</p></div>
+            <div style="text-align: center;"><h3 class="accent">Escalable</h3><p>Infraestructura global</p></div>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 2: El Producto Central -->
+    <div class="slide-container" id="slide2">
+        <h2 class="slide-title">El Núcleo: Acceso & Identidad</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div>
+                    <p>Nuestra solución no depende de motores de búsqueda complejos, sino de un acceso directo y privado:</p>
+                    <ul class="bullet-list">
+                        <li><i class="fa-solid fa-qrcode"></i> <strong>Redirección Inteligente:</strong> El QR vincula físicamente el espacio con el memorial digital.</li>
+                        <li><i class="fa-solid fa-key"></i> <strong>Acceso por ID:</strong> Sistema de 4 dígitos para búsqueda rápida y control de privacidad.</li>
+                        <li><i class="fa-solid fa-hourglass-half"></i> <strong>Estados de Memoria:</strong> Gestión de perfiles "Activos", "En Construcción" o "Privados".</li>
+                    </ul>
+                </div>
+                <div style="text-align: center;">
+                    <div class="tile" style="display: inline-block; width: 300px;">
+                        <i class="fa-solid fa-fingerprint" style="font-size: 60px; color: #b39a71;"></i>
+                        <p>ID de Acceso Único</p>
+                        <div class="id-badge">A-724</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 3: Ecosistema Técnico -->
+    <div class="slide-container" id="slide3">
+        <h2 class="slide-title">Componentes del Ecosistema</h2>
+        <div class="content-area">
+            <div style="display: flex; gap: 20px;">
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-landmark"></i></div>
+                    <h3>Portal Institucional</h3>
+                    <p>Landing page neutral para alianzas con entidades, fundaciones y usuarios finales.</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Plataforma de Gestión</h3>
+                    <p>Dashboard central para control de registros, generación de QRs y monitoreo de estados.</p>
+                </div>
+                <div class="tile">
+                    <div class="icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Motor de Memoriales</h3>
+                    <p>Sistema de plantillas dinámicas que renderizan el contenido de forma solemne.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 4: Gestión del Sistema -->
+    <div class="slide-container" id="slide4">
+        <h2 class="slide-title">Gestión Interna del Sistema</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000&auto=format&fit=crop" alt="Dashboard de gestión">
+                </div>
+                <div style="display: flex; flex-direction: column; justify-content: center;">
+                    <ul class="bullet-list">
+                        <li><i class="fa-solid fa-list-check"></i> <strong>Control de Registros:</strong> Base de datos centralizada de perfiles.</li>
+                        <li><i class="fa-solid fa-qrcode"></i> <strong>Gestor de QRs:</strong> Generación masiva o individual de códigos vinculados.</li>
+                        <li><i class="fa-solid fa-toggle-on"></i> <strong>Modulación de Estados:</strong> Activación inmediata del servicio tras la adquisición.</li>
+                        <li><i class="fa-solid fa-shield-halved"></i> <strong>Seguridad:</strong> Sin usuarios complejos; acceso controlado por administrador.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 5: Inversión y Escala -->
+    <div class="slide-container" id="slide5">
+        <h2 class="slide-title">Estructura de Costos & Escalabilidad</h2>
+        <div class="content-area">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Concepto</th>
+                        <th>Rango de Inversión</th>
+                        <th>Naturaleza</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Infraestructura Cloud</td>
+                        <td>Baja (Pago por uso)</td>
+                        <td>Escalable</td>
+                    </tr>
+                    <tr>
+                        <td>Mantenimiento de Dominios</td>
+                        <td>Fijo (Anual)</td>
+                        <td>Predecible</td>
+                    </tr>
+                    <tr>
+                        <td>Desarrollo de Plantillas</td>
+                        <td>Variable</td>
+                        <td>Mejora Continua</td>
+                    </tr>
+                    <tr>
+                        <td>Soporte y Seguridad</td>
+                        <td>Mensual</td>
+                        <td>Operativo</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 30px; font-style: italic; text-align: center;">Modelo diseñado para operar globalmente con ajustes mínimos por región.</p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 6: Roadmap de Formalización -->
+    <div class="slide-container" id="slide6">
+        <h2 class="slide-title">Roadmap Operativo & Legal</h2>
+        <div class="content-area">
+            <div class="two-column">
+                <div class="tile">
+                    <h3>Etapa de Lanzamiento</h3>
+                    <p>• Constitución legal de la entidad.<br>
+                       • Registro de propiedad intelectual del software.<br>
+                       • Formalización de términos de servicio y privacidad.</p>
+                </div>
+                <div class="tile">
+                    <h3>Etapa de Alianzas</h3>
+                    <p>• Acuerdos marco con instituciones custodias.<br>
+                       • Implementación de facturación electrónica integrada.<br>
+                       • Auditoría de protección de datos personales.</p>
+                </div>
+            </div>
+            <p style="margin-top: 40px; font-size: 18px; color: #b39a71;">*Basado en estándares internacionales de protección de datos y comercio digital.</p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 7: Conclusión -->
+    <div class="slide-container title-layout" id="slide7">
+        <h2 style="font-size: 55px;">Un Legado que <span class="accent">Trasciende</span></h2>
+        <div style="max-width: 800px; border-top: 1px solid #b39a71; margin-top: 40px; padding-top: 40px;">
+            <p>Invertimos en tecnología para proteger lo más valioso: la historia y la identidad humana. Un producto universal, respetuoso y eterno.</p>
+            <h3 class="accent" style="margin-top: 50px; font-style: italic;">Memorial Eterno - Digital Preservation Systems</h3>
+        </div>
+    </div>
+
+</body>
+</html>
